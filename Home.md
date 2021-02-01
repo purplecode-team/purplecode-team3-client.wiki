@@ -18,3 +18,13 @@ Welcome to the purplecode-team3 wiki!
 
 </div>
 </details>
+
+<details>
+<summary> 3주차: 정보구조도 & DB 설계  </summary>
+<div markdown="1">
+
+[정보 구조도](https://github.com/purplecode-team/purplecode-team3/wiki/%EC%A0%95%EB%B3%B4%EA%B5%AC%EC%A1%B0%EB%8F%84) <br/>
+[DB 설계](https://github.com/purplecode-team/purplecode-team3/wiki/DB-%EC%84%A4%EA%B3%84)
+
+</div>
+</details>
