@@ -15,7 +15,7 @@
 - lib/graphql/ - Graphql functions.
 - lib/util/ - 기타 개발에 도움이 되는 함수들 
 
-## 2. Coding Convention
+## 2. Coding Conventions
 
 ### 2.1 Typescript 
 - tsx 파일 (pages, components, container 안의 React components) -> PascalCase로 작성 
