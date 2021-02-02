@@ -40,7 +40,7 @@ export interface Coordinate {
 실수를 줄이고, 가독성을 높이기 위해서 `for`, `while` 등을 이용해서 직접 반복문을 도는게 아니라 가급적 [Array Iteration Methods](https://www.w3schools.com/js/js_array_iteration.asp) 이용합시다. 
 
 ### 2.4 Hooks 
-컴포넌트의 복잡도를 낮추기 위해서, custom hooks를 적극적으로 사용할 것을 관장합니다.
+컴포넌트의 복잡도를 낮추기 위해서, custom hooks를 적극적으로 사용할 것을 권장합니다.
 
 ## 3. Git 
 ### 3.1 Commit Message Conventions
