@@ -1,5 +1,7 @@
 Welcome to the purplecode-team3 wiki!
 
+✨ Our Rules - [Coding Convention](https://github.com/purplecode-team/purplecode-team3/wiki/Coding-Convention)
+
 <details>
 <summary> 0, 1주차: 프로젝트 구상 </summary>
 <div markdown="1">
