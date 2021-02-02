@@ -43,7 +43,7 @@ export interface Coordinate {
 컴포넌트의 복잡도를 낮추기 위해서, custom hooks를 적극적으로 사용할 것을 관장합니다.
 
 ## 3. Git 
-### 3.1 Commit Message Convention 
+### 3.1 Commit Message Conventions
 
 - add : 새로운 기능을 추가
 - modify : 기존 기능을 수정
