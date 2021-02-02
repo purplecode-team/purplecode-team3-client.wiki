@@ -5,9 +5,8 @@
 - routes.tsx - App navigation. 
 - pages/ - Pages (container들을 단순히 감싸는 역할, routes.ts에서 렌더링할 각각의 페이지들)
 - containers/feature/ - component들을 감싸서 레이아웃을 만드는 역할, [Atomic Design](https://bradfrost.com/blog/post/atomic-web-design/)에서 organisms 정도의 단계 
-- components/feature/ - 실제 기능을 담당하는 컴포넌트들, [Atomic Design](https://bradfrost.com/blog/post/atomic-web-design/)에서 molecules 정도의 단계 
-  ex) components/main/UserProfile/index.tsx
- ex) components/main/UserProfile/style.tsx
+- components/feature/ - 실제 기능을 담당하는 컴포넌트들, [Atomic Design](https://bradfrost.com/blog/post/atomic-web-design/)에서 molecules 정도의 단계
+  > ex) components/main/UserProfile/index.tsx / components/main/UserProfile/style.tsx
 - components/common/ - Shared components
 - lib/ - libraries
 - lib/hooks/ - React Custom Hooks.
