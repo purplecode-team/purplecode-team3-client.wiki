@@ -17,7 +17,7 @@
 
 ## 2. Coding Convention
 
-### Typescript 
+### 2.1 Typescript 
 - tsx 파일 (pages, components, container 안의 React components) -> PascalCase로 작성 
 ex) HeaderUserMenu.tsx
 - 나머지 ts 파일들 (hooks, api, graphql...) -> camelCase로 작성
@@ -33,14 +33,14 @@ export interface Coordinate {
 }
 ```
 
-### Styled Components
+### 2.2 Styled Components
 [wrapper vs container](https://stackoverflow.com/questions/4059163/css-language-speak-container-vs-wrapper/33404137#33404137)
 
-### Iterator 
+### 2.3 Iterator 
 
 실수를 줄이고, 가독성을 높이기 위해서 `for`, `while` 등을 이용해서 직접 반복문을 도는게 아니라 가급적 [Array Iteration Methods](https://www.w3schools.com/js/js_array_iteration.asp) 이용합시다. 
 
-### Hooks 
+### 2.4 Hooks 
 컴포넌트의 복잡도를 낮추기 위해서, custom hooks를 적극적으로 사용할 것을 관장합니다.
 
 ## 3. Git 
