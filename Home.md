@@ -32,7 +32,7 @@ Welcome to the purplecode-team3 wiki!
 </details>
 
 <details>
-<summary> 3주차: 정보구조도 & DB 설계  </summary>
+<summary> 4주차: 정보구조도 & DB 설계  </summary>
 <div markdown="1">
 
 [4주차 회의록](https://github.com/purplecode-team/purplecode-team3/wiki/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
