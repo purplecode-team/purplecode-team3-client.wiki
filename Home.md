@@ -41,7 +41,7 @@ Welcome to the purplecode-team3 wiki!
 </details>
 
 <details>
-<summary> 5주차: 정보구조도 & DB 설계  </summary>
+<summary> 5주차: 개발  </summary>
 <div markdown="1">
 
 [2/27 회의록](https://github.com/purplecode-team/purplecode-team3-client/wiki/2-27-%ED%9A%8C%EC%9D%98%EB%A1%9D)
